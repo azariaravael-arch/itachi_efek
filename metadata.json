@@ -1,0 +1,6 @@
+{
+  "name": "KarasuCam — Itachi Crow Clone Studio",
+  "description": "Efek kamera interaktif Karasu Bunshin (Itachi Uchiha) dengan deteksi gestur tangan, kawanan gagak cel-shaded, tinta merah Tsukuyomi, dan Sharingan.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
